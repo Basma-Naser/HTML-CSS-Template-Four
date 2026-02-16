@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/framework.css" />
+    <link rel="stylesheet" href="css/master.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page d-flex ">
+      <div class="sidebar bg-white p-20 p-relative ">
+        <h3 class="p-relative txt-c mt-0">Elzero</h3>
+        <ul>
+          <li>
+            <a class="active d-flex align-center fs-14 c-black rad-6 p-10 " href="index.html">
+              <i class="far fa-chart-bar fa-fw"></i>
+              <span class="hide-mobile">Dashboard</span>
+            </a>
+          </li><li>
+            <a class="d-flex align-center fs-14 c-black rad-6 p-10 " href="setting.html">
+              <i class="fas fa-gear fa-fw"></i>
+              <span>Setting</span>
+            </a>
+          </li><li>
+            <a class=" d-flex align-center fs-14 c-black rad-6 p-10 " href="profile.html">
+              <i class="far fa-user fa-fw"></i>
+              <span>Profile</span>
+            </a>
+          </li><li>
+            <a class=" d-flex align-center fs-14 c-black rad-6 p-10 " href="projects.html">
+              <i class="fas fa-diagram-project fa-fw"></i>
+              <span>Projects</span>
+            </a>
+          </li><li>
+            <a class=" d-flex align-center fs-14 c-black rad-6 p-10 " href="courses.html">
+              <i class="fas fa-graduation-cap fa-fw"></i>
+              <span>Courses</span>
+            </a>
+          </li><li>
+            <a class=" d-flex align-center fs-14 c-black rad-6 p-10 " href="friends.html">
+              <i class="far fa-circle-user fa-fw"></i>
+              <span>Friends</span>
+            </a>
+          </li><li>
+            <a class=" d-flex align-center fs-14 c-black rad-6 p-10 " href="files.html">
+              <i class="far fa-file fa-fw"></i>
+              <span>Files</span>
+            </a>
+          </li><li>
+            <a class=" d-flex align-center fs-14 c-black rad-6 p-10 " href="plans.htmla">
+              <i class="far fa-credit-card fa-fw"></i>
+              <span>Plans</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="content w-full">
+        <!-- Start Head -->
+        <div class="head bg-white p-15 between-flex ">
+          <div class="search p-relative">
+            <input type="search" placeholder="Type A Keyword">
+          </div>
+          <div class="icons d-flex align-center">
+              <span class="notification p-relative">
+                <i class="far fa-bell fa-lg"></i>
+              </span>
+              <img src="images/avatar.png" alt="">
+          </div>
+        </div>
+        <!-- End Head -->
+        <!--Start Dashboard-->
+        <h1 class="p-relative">Dashboard</h1>
+        <div class="wrapper">
+          <div class="box welcome bg-white">
+            <div class="head p-relative">
+              <h2>Welcome
+                <span>Elzero</span>
+              </h2>
+              <img src="images/welcome.png" alt="">
+            </div>
+            <div class="center">
+              <div>Osama Elzero <span>Developer</span></div>
+              <div>80<span>Projects</span></div>
+              <div>$8500 <span>Developer</span></div>              
+            </div>
+            <a href="profile.html" class="visit btn-shape">Profile</a>            
+          </div>
+          <!-- End Dashboard -->
+          <!-- Start Quick Draft -->
+          <div class="quick-draft p-20 bg-white rad-10">
+            <h2 class="mt-0 mb-10">Quick Draft</h2>
+            <p class="mt-0 mb-20 c-gray fs-15">Write A Draft For Your Ideas</p>
+            <form action="">
+              <input class="d-block mb-20 w-full p-10 b-none bg-eee rad-6" type="text" placeholder="Title">
+              <textarea class="d-block mb-20 w-full p-10 b-none bg-eee rad-6" placeholder="Your Thought"></textarea>
+              <input class="save d-block fs-14 bg-blue c-white b-none w-fit btn-shape" type="submit" value="Save">
+            </form>
+          </div>
+          <!-- End Quick Draft -->
+          <!-- Start Targets -->
+          <div class="target p-20 bg-white rad-10 ">
+            <h2 class="mt-0 mb-10">Yearly Targets</h2>
+            <p class="mt-0 mb-20 c-gray fs-15">Targets Of The Year</p>
+            <div class="line mb-20 blue center-flex  ">
+              <div class="icon center-flex">
+                <i class="fas fa-dollar-sign fa-lg c-blue"></i>
+              </div>
+              <div class="details">
+                <span class="fs-14 c-gray ">Money</span>
+                <span class="d-block mt-5 mb-10 fw-bold">$20.000</span>
+                <div class="progress p-relative">
+                  <span class="bg-blue blue" style="width: 80%;">
+                    <span class="bg-blue">80%</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="line mb-20 orange center-flex  ">
+              <div class="icon center-flex">
+                <i class="fas fa-code fa-lg c-orange"></i>
+              </div>
+              <div class="details">
+                <span class="fs-14 c-gray ">Projects</span>
+                <span class="d-block mt-5 mb-10 fw-bold">24</span>
+                <div class="progress p-relative">
+                  <span class="bg-orange orange" style="width: 55%;">
+                    <span class="bg-orange">55%</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="line mb-20 green center-flex  ">
+              <div class="icon center-flex">
+                <i class="fas fa-user fa-lg c-green"></i>
+              </div>
+              <div class="details">
+                <span class="fs-14 c-gray ">Team</span>
+                <span class="d-block mt-5 mb-10 fw-bold">12</span>
+                <div class="progress p-relative">
+                  <span class="bg-green green" style="width: 75%;">
+                    <span class="bg-green">75%</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+          <!-- End Targets -->
+          <!-- Start Tickets -->
+           <div class="tickets p-20 bg-white rad-10">
+            <h2 class="mt-0 mb-10">Tickets Statistics</h2>
+            <p class="mt-0 mb-20 c-gray fs-15">Everything About Support Tickets</p>
+            <div class="d-flex f-wrap txt-c gap-20">
+              <div class="box p-20 rad-10 c-gray fs-13 bor">
+                <i class="far fa-rectangle-list fa-2x mb-10 c-orange"></i>
+                <span class="d-block c-black fw-bold fs-25 mb-5">2500</span>
+                Total
+              </div>
+              <div class="box p-20 rad-10 c-gray fs-13 bor">
+                <i class="far fa-spinner fa-2x mb-10 c-blue"></i>
+                <span class="d-block c-black fw-bold fs-25 mb-5">500</span>
+                Total
+              </div>
+              <div class="box p-20 rad-10 c-gray fs-13 bor">
+                <i class="far fa-circle-check fa-2x mb-10 c-green"></i>
+                <span class="d-block c-black fw-bold fs-25 mb-5">1900</span>
+                Total
+              </div>
+              <div class="box p-20 rad-10 c-gray fs-13 bor">
+                <i class="far fa-rectangle-xmark fa-2x mb-10 c-red"></i>
+                <span class="d-block c-black fw-bold fs-25 mb-5">100</span>
+                Total
+              </div>
+            </div>
+          </div>
+          <!-- End Tickets -->
+          <!-- Start News -->
+          <div class="news p-20 bg-white rad-10 txt-c-mobile">
+            <h2 class="mt-0 mb-10">Latest News</h2>
+            <div class="raw d-flex align-center">
+              <img class="rad-10 " src="images/news-01.png" alt="">
+              <div class="text mt-0 ">
+                <h3 class=" ">Created SASS Section</h3>
+                <p class="m-0 fs-14 c-gray">New SASS Examples & Tutorials</p>
+              </div>
+              <div class="days btn-shape bg-eee fs-13">3 Days Ago</div>
+            </div><div class="raw d-flex align-center">
+              <img class="rad-10 " src="images/news-02.png" alt="">
+              <div class="text mt-0 ">
+                <h3 class=" ">Created SASS Section</h3>
+                <p class="m-0 fs-14 c-gray">New SASS Examples & Tutorials</p>
+              </div>
+              <div class="days btn-shape bg-eee fs-13">3 Days Ago</div>
+            </div><div class="raw d-flex align-center">
+              <img class="rad-10 " src="images/news-03.png" alt="">
+              <div class="text mt-0 ">
+                <h3 class=" ">Created SASS Section</h3>
+                <p class="m-0 fs-14 c-gray">New SASS Examples & Tutorials</p>
+              </div>
+              <div class="days btn-shape bg-eee fs-13">3 Days Ago</div>
+            </div><div class="raw d-flex align-center">
+              <img class="rad-10 " src="images/news-04.png" alt="">
+              <div class="text mt-0 ">
+                <h3 class=" ">Created SASS Section</h3>
+                <p class="m-0 fs-14 c-gray">New SASS Examples & Tutorials</p>
+              </div>
+              <div class="days btn-shape bg-eee fs-13">3 Days Ago</div>
+            </div>
+          </div>
+          <!-- End News -->
+          <!-- Start Tasks -->
+           <div class="tasks p-20 bg-white rad-10">
+            <h2 class="mt-0 mb-10">Latest Tasks</h2>
+            <div class="line between-flex ">
+              <div class="text">
+                <h3 class="fs-15 mb-5 mt-0">Record One New Video</h3>
+                <span class="fs-14 m-0 c-gray">Record Python Create Exe Project</span>
+              </div>
+              <i class="fa-solid fa-trash-can delete trs"></i>
+            </div><div class="line between-flex ">
+              <div class="text">
+                <h3 class="fs-15 mb-5 mt-0">Record One New Video</h3>
+                <span class="fs-14 m-0 c-gray">Record Python Create Exe Project</span>
+              </div>
+              <i class="fa-solid fa-trash-can delete trs"></i>
+            </div><div class="line between-flex ">
+              <div class="text">
+                <h3 class="fs-15 mb-5 mt-0">Record One New Video</h3>
+                <span class="fs-14 m-0 c-gray">Record Python Create Exe Project</span>
+              </div>
+              <i class="fa-solid fa-trash-can delete trs"></i>
+            </div><div class="line between-flex ">
+              <div class="text special">
+                <h3 class="fs-15 mb-5 mt-0">Record One New Video</h3>
+                <span class="fs-14 m-0 c-gray">Record Python Create Exe Project</span>
+              </div>
+              <i class="fa-solid fa-trash-can delete trs"></i>
+            </div><div class="line between-flex ">
+              <div class="text">
+                <h3 class="fs-15 mb-5 mt-0">Record One New Video</h3>
+                <span class="fs-14 m-0 c-gray">Record Python Create Exe Project</span>
+              </div>
+              <i class="fa-solid fa-trash-can delete trs"></i>
+            </div>
+           </div>
+          <!-- End Tasks -->
+          <!-- Start Top -->
+           <div class="top p-20 bg-white rad-10">
+            <h2 class="mt-0 mb-20">Top Search Items</h2>
+            <div class="head d-flex space-between mb-10 c-gray">
+              <p class="">Keyword</p>
+              <p class="">Search Count</p>
+            </div>
+            <div class="line d-flex space-between pt-15 pb-15">
+              <span class="fs-25 mb-20 mt-5">Programming</span>
+              <span class="number fs-15 btn-shape bg-eee ">220</span>
+            </div><div class="line d-flex space-between pt-15 pb-15">
+              <span class="fs-25 mb-20 mt-5">JavaScript</span>
+              <span class="number fs-15 btn-shape bg-eee">180</span>
+            </div><div class="line d-flex space-between pt-15 pb-15">
+              <span class="fs-25 mb-20 mt-5">PHP</span>
+              <span class="number fs-15 btn-shape bg-eee">160</span>
+            </div><div class="line d-flex space-between pt-15 pb-15">
+              <span class="fs-25 mb-20 mt-5">Code</span>
+              <span class="number fs-15 btn-shape bg-eee">145</span>
+            </div><div class="line d-flex space-between pt-15 pb-15">
+              <span class="fs-25 mb-20 mt-5">Design</span>
+              <span class="number fs-15 btn-shape bg-eee">110</span>
+            </div><div class="line d-flex space-between pt-15 pb-15">
+              <span class="fs-25 mb-20 mt-5">Logic</span>
+              <span class="number fs-15 btn-shape bg-eee">95</span>
+            </div>
+           </div>
+          <!-- End Top -->
+          <!-- Start Upload -->
+          <div class="upload p-20 bg-white rad-10">
+            <h2 class="mt-0 mb-10">Latest Uploads</h2>
+            <div class="line between-flex pb-10 mb-10">
+              <div class=" d-flex align-center">
+                <img class="mr-10" src="images/pdf.svg" alt="">
+                <div class="text">
+                  <h3 class="mb-5 mt-0">my-file.pdf</h3>
+                  <span class="d-block fs-15 c-gray">Elzero</span>
+                </div>
+              </div>
+                <span class="number fs-15 btn-shape bg-eee">2.9mb</span>
+            </div>
+            <div class="line between-flex pb-10 mb-10">
+              <div class=" d-flex align-center">
+                <img class="mr-10" src="images/pdf.svg" alt="">
+                <div class="text">
+                  <h3 class="mb-5 mt-0">my-file.pdf</h3>
+                  <span class="d-block fs-15 c-gray">Elzero</span>
+                </div>
+              </div>
+                <span class="number fs-15 btn-shape bg-eee">2.9mb</span>
+            </div>
+            <div class="line between-flex pb-10 mb-10">
+              <div class=" d-flex align-center">
+                <img class="mr-10" src="images/pdf.svg" alt="">
+                <div class="text">
+                  <h3 class="mb-5 mt-0">my-file.pdf</h3>
+                  <span class="d-block fs-15 c-gray">Elzero</span>
+                </div>
+              </div>
+                <span class="number fs-15 btn-shape bg-eee">2.9mb</span>
+            </div>
+            <div class="line between-flex pb-10 mb-10">
+              <div class=" d-flex align-center">
+                <img class="mr-10" src="images/pdf.svg" alt="">
+                <div class="text">
+                  <h3 class="mb-5 mt-0">my-file.pdf</h3>
+                  <span class="d-block fs-15 c-gray">Elzero</span>
+                </div>
+              </div>
+                <span class="number fs-15 btn-shape bg-eee">2.9mb</span>
+            </div>
+            <div class="line between-flex pb-10 mb-10">
+              <div class=" d-flex align-center">
+                <img class="mr-10" src="images/pdf.svg" alt="">
+                <div class="text">
+                  <h3 class="mb-5 mt-0">my-file.pdf</h3>
+                  <span class="d-block fs-15 c-gray">Elzero</span>
+                </div>
+              </div>
+                <span class="number fs-15 btn-shape bg-eee">2.9mb</span>
+            </div>
+            <div class="line between-flex pb-10 mb-10">
+              <div class=" d-flex align-center">
+                <img class="mr-10" src="images/pdf.svg" alt="">
+                <div class="text">
+                  <h3 class="mb-5 mt-0">my-file.pdf</h3>
+                  <span class="d-block fs-15 c-gray">Elzero</span>
+                </div>
+              </div>
+                <span class="number fs-15 btn-shape bg-eee">2.9mb</span>
+            </div>
+          </div>
+          <!-- End Upload -->
+          <!-- Start last -->
+          <div class="last p-20 bg-white rad-10 p-relative">
+            <h2 class="mt-0 mb-20">Last Project Progress</h2>
+            <ul class="list m-0 p-relative">
+              <li class=" mt-25  done d-flex align-center">Got The Project</li>
+              <li class=" mt-25 done d-flex align-center">Started The Project</li>
+              <li class=" mt-25 done d-flex align-center">The Project About To Finish</li>
+              <li class=" mt-25 done current d-flex align-center ">Test The Project</li>
+              <li class=" mt-25 d-flex align-center">Finish The Project & Get Money</li>
+            </ul>
+            <img class="lanch-icon hide-mobile" src="images/project.png" alt="">
+          </div>
+          <!-- End last -->
+          <!-- Start Reminders -->
+          <div class="reminder p-20 bg-white rad-10 p-relative">
+            <h2 class="mt-0 mb-25">Reminders</h2>
+            <ul class="m-0">
+              <li class="one pl-15 mt-15" ><p class="fw-bold fs-20 mt-0 mb-5">Check My Tasks List</p><span class="c-gray fs-13">28/09/2022 - 12:00am</span></li>
+              <li class="two pl-15 mt-15"><p class="fw-bold fs-20 mt-0 mb-5">Check My Projects</p><span class="c-gray fs-13">26/10/2022 - 12:00am</span></li>
+              <li class="three pl-15 mt-15"><p class="fw-bold fs-20 mt-0 mb-5">Call All My Clients</p><span class="c-gray fs-13">05/11/2022 - 12:00am</span></li>
+              <li class="four pl-15 mt-15"><p class="fw-bold fs-20 mt-0 mb-5">Finish The Development Workshop</p><span class="c-gray fs-13">20/12/2022 - 12:00am<span></li>
+            </ul>
+          </div>
+          <!-- End Reminders -->
+          <!-- Start Post -->
+          <div class="post p-20 bg-white rad-10 p-relative">
+            <h2 class="mt-0 mb-25">Latest Post</h2>
+            <div class="head d-flex align-center pb-15">
+              <img src="images/avatar.png" alt="">
+              <div class="ml-20">
+                <h3 class="fs-20 mb-5 fw-bold">Osama Elzero</h3>
+                <span class="d-block c-gray fs-15">About 3 Hours Ago</span>
+              </div>
+            </div>
+            <div class="center pt-15 pb-15 txt-c-mobile"><p>You can fool all of the people some of the time, and some of the people all of the time, but you can't fool all of the people all of the time.</p></div>
+            <div class="foot between-flex p-15 c-gray">
+              <div>
+                <i class="far fa-heart"></i>
+                <span>1.8K</span>
+              </div>
+              <div>
+                <i class="far fa-comments"></i>
+                <span>500</span>
+              </div>
+            </div>
+          </div>
+          <!-- End Post -->
+          <!-- Start Social -->
+          <div class="social p-20 bg-white rad-10 p-relative">
+            <h2 class="mt-0 mb-25">Social Media Stats</h2>
+              <div class="raw twitter p-relative p-15 between-flex mb-10">
+                <i class="fa-brands fa-twitter fa-2x h-full c-white center-flex "></i>
+                <span>90K Followers</span>
+                <a class="fs-13 btn-shape c-white " href="#">Follow</a>
+              </div>
+              <div class="raw facebook p-relative p-15 between-flex mb-10">
+                <i class="fa-brands fa-facebook-f fa-2x h-full c-white center-flex "></i>
+                <span>2M Like</span>
+                <a class="fs-13 btn-shape c-white " href="#">Like</a>
+              </div>
+              <div class="raw youtube p-relative p-15 between-flex mb-10">
+                <i class="fa-brands fa-youtube fa-2x h-full c-white center-flex "></i>
+                <span>1M Subs</span>
+                <a class="fs-13 btn-shape c-white" href="#">Subscribe</a>
+              </div>
+              <div class="raw linkedin p-relative p-15 between-flex mb-10">
+                <i class="fa-brands fa-linkedin fa-2x h-full c-white center-flex "></i>
+                <span>70K Followers</span>
+                <a class="fs-13 btn-shape c-white " href="#">Follow</a>
+              </div>
+          </div>
+          <!-- End Social -->
+          <!-- Start Projects -->
+          <div class="projects p-20 bg-white rad-10 ">
+            <h2 class="mt-0 mb-20">Projects</h2>
+            <div class="table">
+              <table>
+                <thead class="bg-eee fs-20 fw-bold">
+                  <td>Name</td>
+                  <td>Finish Date</td>
+                  <td>Client</td>
+                  <td>Price</td>
+                  <td>Team</td>
+                  <td>Status</td>
+                </thead>
+                <tr>
+                  <td>Ministry Wikipedia</td>
+                  <td>10 May 2022</td>
+                  <td>Ministry</td>
+                  <td>$5300</td>
+                  <td><div class=" images d-flex">
+                    <img class="img" src="images/team-01.png" alt="">
+                    <img class="img" src="images/team-02.png" alt="">
+                    <img class="img" src="images/team-03.png" alt="">
+                    <img class="img" src="images/team-04.png" alt="">
+                  </div></td>
+                  <td><div class="state bg-orange fs-14 btn-shape c-white w w-fit">Pending</div></td>
+                </tr><tr>
+                  <td>Elzero Shop</td>
+                  <td>12 Oct 2021</td>
+                  <td>Elzero Company</td>
+                  <td>$1500</td>
+                  <td><div class=" images d-flex">
+                    <img class="img" src="images/team-01.png" alt="">
+                    <img class="img" src="images/team-02.png" alt="">
+                    <img class="img" src="images/team-04.png" alt="">
+                  </div></td>
+                  <td><div class="state bg-blue fs-14 btn-shape c-white w w-fit">In Progress</div></td>
+                </tr><tr>
+                  <td>Bouba App</td>
+                  <td>05 Sep 2021</td>
+                  <td>Bouba</td>
+                  <td>$800</td>
+                  <td><div class=" images d-flex">
+                    <img class="img" src="images/team-02.png" alt="">
+                    <img class="img" src="images/team-03.png" alt="">
+                  </div></td>
+                  <td><div class="state bg-green fs-14 btn-shape c-white w w-fit">Completed</div></td>
+                </tr><tr>
+                  <td>Mahmoud Website</td>
+                  <td>22 May 2021</td>
+                  <td>Mahmoud</td>
+                  <td>$600</td>
+                  <td><div class="images d-flex">
+                    <img class="img" src="images/team-01.png" alt="">
+                    <img class="img" src="images/team-02.png" alt="">
+                  </div></td>
+                  <td><div class="state bg-green fs-14 btn-shape c-white w w-fit">Completed</div></td>
+                </tr><tr>
+                  <td>Sayed Website</td>
+                  <td>24 May 2021</td>
+                  <td>Sayed</td>
+                  <td>$300</td>
+                  <td><div class="images d-flex">
+                    <img class="img" src="images/team-01.png" alt="">
+                    <img class="img" src="images/team-03.png" alt="">
+                  </div></td>
+                  <td><div class="state bg-red fs-14 btn-shape c-white w w-fit">Rejected</div></td>
+                </tr><tr>
+                  <td>Arena Application</td>
+                  <td>01 May 2021</td>
+                  <td>Arena Company</td>
+                  <td>$2600</td>
+                  <td><div class="images d-flex">
+                    <img class="img" src="images/team-01.png" alt="">
+                    <img class="img" src="images/team-02.png" alt="">
+                    <img class="img" src="images/team-03.png" alt="">
+                    <img class="img" src="images/team-04.png" alt="">
+                  </div></td>
+                  <td><div class="state bg-green fs-14 btn-shape c-white w w-fit">Completed</div></td>
+                </tr>
+              </table>
+            </div>
+           </div>
+          <!-- End Projects -->
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
